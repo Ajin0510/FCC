@@ -53,32 +53,7 @@ export default function Herosection() {
 
         <div className={`absolute inset-0 block md:hidden`}>
 
-          {/* Mobile blurred background */}
-
-          <motion.img
-            src="/herofinal.png"
-            alt=""
-            initial={{
-              scale: 1.08,
-            }}
-            animate={{
-              scale: [1.08, 1.12, 1.08],
-            }}
-            transition={{
-              duration: 20,
-              repeat: Infinity,
-              ease: "easeInOut",
-            }}
-            className={`
-              absolute
-              inset-0
-              h-full
-              w-full
-              object-cover
-              opacity-40
-              blur-xl
-            `}
-          />
+          {/* Keep the mobile image area clear so the complete photo is visible. */}
 
           {/* =================================================
               MOBILE PLAYER IMAGE
@@ -92,9 +67,11 @@ export default function Herosection() {
     absolute
     inset-x-0
     top-[145px]
-    h-[360px]
-    sm:h-[430px]
+    bottom-[105px]
     overflow-hidden
+    flex
+    items-center
+    justify-center
   `}
 >
             <motion.img
@@ -117,15 +94,10 @@ animate={{
                 ease: "easeInOut",
               }}
               className={`
-                absolute
-                left-1/2
-                top-1/2
-                h-auto
+                h-full
                 w-full
-                min-w-full
-                max-w-none
-                -translate-x-1/2
-                -translate-y-1/2
+                object-contain
+                object-center
               `}
             />
           </div>
@@ -530,6 +502,10 @@ animate={{
 
             md:bottom-10
             md:px-8
+            bg-black/95
+            py-3
+            md:bg-transparent
+            md:py-0
           `}
         >
 
