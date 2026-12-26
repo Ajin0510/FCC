@@ -22,12 +22,12 @@ export default function Herosection() {
 
   return (
     <section
-      className="
+      className={`
         relative
         left-1/2
         w-screen
         -translate-x-1/2
-        min-h-[700px]
+        min-h-[560px]
         overflow-hidden
         bg-black
 
@@ -37,21 +37,21 @@ export default function Herosection() {
         lg:min-h-screen
         xl:min-h-screen
         2xl:min-h-screen
-      "
+      `}
     >
 
       {/* =====================================================
           BACKGROUND
       ====================================================== */}
 
-      <div className="absolute inset-0 overflow-hidden bg-black">
+      <div className={`absolute inset-0 overflow-hidden bg-black`}>
 
         {/* =================================================
             MOBILE BACKGROUND
             BELOW 768px
         ================================================== */}
 
-        <div className="absolute inset-0 block md:hidden">
+        <div className={`absolute inset-0 block md:hidden`}>
 
           {/* Mobile blurred background */}
 
@@ -69,7 +69,7 @@ export default function Herosection() {
               repeat: Infinity,
               ease: "easeInOut",
             }}
-            className="
+            className={`
               absolute
               inset-0
               h-full
@@ -77,7 +77,7 @@ export default function Herosection() {
               object-cover
               opacity-40
               blur-xl
-            "
+            `}
           />
 
           {/* =================================================
@@ -87,34 +87,36 @@ export default function Herosection() {
               scale is controlled by Motion itself.
           ================================================== */}
 
-          <div
-            className="
-              absolute
-              inset-x-0
-              top-[145px]
-              h-[430px]
-              overflow-hidden
-            "
-          >
+         <div
+  className={`
+    absolute
+    inset-x-0
+    top-[145px]
+    h-[360px]
+    sm:h-[430px]
+    overflow-hidden
+  `}
+>
             <motion.img
               src="/herofinal.png"
               alt="Friends Cricket Club players"
-              initial={{
-                scale: 1.35,
-                x: 0,
-                y: 0,
-              }}
-              animate={{
-                scale: [1.35, 1.38, 1.35],
-                x: [0, -2, 0, 2, 0],
-                y: [0, -1, 0, 1, 0],
-              }}
+             initial={{
+  scale: 1,
+  x: 0,
+  y: 0,
+}}
+
+animate={{
+  scale: [1, 1.02, 1],
+  x: [0, -1, 0, 1, 0],
+  y: [0, -1, 0, 1, 0],
+}}
               transition={{
                 duration: 18,
                 repeat: Infinity,
                 ease: "easeInOut",
               }}
-              className="
+              className={`
                 absolute
                 left-1/2
                 top-1/2
@@ -124,7 +126,7 @@ export default function Herosection() {
                 max-w-none
                 -translate-x-1/2
                 -translate-y-1/2
-              "
+              `}
             />
           </div>
         </div>
@@ -134,7 +136,7 @@ export default function Herosection() {
             768px AND ABOVE
         ================================================== */}
 
-        <div className="absolute inset-0 hidden md:block">
+        <div className={`absolute inset-0 hidden md:block`}>
 
           {/* Blurred background */}
 
@@ -156,7 +158,7 @@ export default function Herosection() {
               repeat: Infinity,
               ease: "easeInOut",
             }}
-            className="
+            className={`
               absolute
               inset-0
               h-full
@@ -164,7 +166,7 @@ export default function Herosection() {
               object-cover
               opacity-50
               blur-xl
-            "
+            `}
           />
 
           {/* Main desktop image */}
@@ -187,14 +189,14 @@ export default function Herosection() {
               repeat: Infinity,
               ease: "easeInOut",
             }}
-            className="
+            className={`
               absolute
               inset-0
               h-full
               w-full
               object-cover
               object-center
-            "
+            `}
           />
 
           {/* =================================================
@@ -219,13 +221,13 @@ export default function Herosection() {
               repeat: Infinity,
               ease: "easeInOut",
             }}
-            className="
+            className={`
               absolute
               inset-0
               h-full
               w-full
               object-cover
-            "
+            `}
           />
         </div>
 
@@ -234,13 +236,13 @@ export default function Herosection() {
         ================================================== */}
 
         <div
-          className="
+          className={`
             absolute
             inset-0
             bg-black/15
 
             md:bg-black/20
-          "
+          `}
         />
 
         {/* =================================================
@@ -248,7 +250,7 @@ export default function Herosection() {
         ================================================== */}
 
         <div
-          className="
+          className={`
             absolute
             inset-x-0
             top-0
@@ -260,7 +262,7 @@ export default function Herosection() {
 
             md:h-[55%]
             md:via-black/30
-          "
+          `}
         />
 
         {/* =================================================
@@ -268,7 +270,7 @@ export default function Herosection() {
         ================================================== */}
 
         <div
-          className="
+          className={`
             absolute
             inset-x-0
             bottom-0
@@ -280,7 +282,7 @@ export default function Herosection() {
 
             md:h-[45%]
             md:via-black/50
-          "
+          `}
         />
       </div>
 
@@ -289,7 +291,7 @@ export default function Herosection() {
       ====================================================== */}
 
       <motion.div
-        className="
+        className={`
           pointer-events-none
           absolute
           left-1/2
@@ -300,7 +302,7 @@ export default function Herosection() {
           rounded-full
           bg-amber-400/10
           blur-[130px]
-        "
+        `}
         animate={{
           scale: [1, 1.2, 1],
           opacity: [0.3, 0.6, 0.3],
@@ -317,16 +319,16 @@ export default function Herosection() {
       ====================================================== */}
 
       <div
-        className="
+        className={`
           relative
           z-10
-          min-h-[700px]
+          min-h-[560px]
           w-full
 
           sm:min-h-[720px]
 
           md:min-h-screen
-        "
+        `}
       >
 
         {/* =================================================
@@ -334,7 +336,7 @@ export default function Herosection() {
         ================================================== */}
 
         <div
-          className="
+          className={`
             absolute
             left-1/2
             top-24
@@ -349,7 +351,7 @@ export default function Herosection() {
             md:top-32
 
             lg:top-32
-          "
+          `}
         >
 
           {/* =================================================
@@ -368,7 +370,7 @@ export default function Herosection() {
             transition={{
               duration: 0.8,
             }}
-            className="
+            className={`
               flex
               items-center
               justify-center
@@ -377,13 +379,13 @@ export default function Herosection() {
               sm:gap-3
 
               md:gap-5
-            "
+            `}
           >
 
             {/* LEFT LINE */}
 
             <div
-              className="
+              className={`
                 h-[2px]
                 w-6
                 shrink-0
@@ -392,13 +394,13 @@ export default function Herosection() {
                 sm:w-8
 
                 md:w-16
-              "
+              `}
             />
 
             {/* TEXT */}
 
             <p
-              className="
+              className={`
                 whitespace-nowrap
                 font-['Poppins']
                 text-[8px]
@@ -412,7 +414,7 @@ export default function Herosection() {
 
                 md:text-sm
                 md:tracking-[5px]
-              "
+              `}
             >
               Established 2018
             </p>
@@ -420,7 +422,7 @@ export default function Herosection() {
             {/* RIGHT LINE */}
 
             <div
-              className="
+              className={`
                 h-[2px]
                 w-6
                 shrink-0
@@ -429,7 +431,7 @@ export default function Herosection() {
                 sm:w-8
 
                 md:w-16
-              "
+              `}
             />
           </motion.div>
 
@@ -453,7 +455,7 @@ export default function Herosection() {
               delay: 0.2,
               ease: "easeOut",
             }}
-            className="
+            className={`
               mt-3
               whitespace-nowrap
               font-['Bebas_Neue']
@@ -470,10 +472,10 @@ export default function Herosection() {
               lg:text-7xl
 
               xl:text-8xl
-            "
+            `}
           >
             FRIENDS{" "}
-            <span className="text-amber-400">
+            <span className={`text-amber-400`}>
               CRICKET
             </span>{" "}
             CLUB
@@ -496,7 +498,7 @@ export default function Herosection() {
               duration: 0.8,
               delay: 0.8,
             }}
-            className="
+            className={`
               mx-auto
               mt-3
               h-[3px]
@@ -506,7 +508,7 @@ export default function Herosection() {
               shadow-amber-400/30
 
               sm:mt-4
-            "
+            `}
           />
         </div>
 
@@ -515,7 +517,7 @@ export default function Herosection() {
         ====================================================== */}
 
         <div
-          className="
+          className={`
             absolute
             bottom-6
             left-0
@@ -528,7 +530,7 @@ export default function Herosection() {
 
             md:bottom-10
             md:px-8
-          "
+          `}
         >
 
           <motion.div
@@ -544,14 +546,14 @@ export default function Herosection() {
               duration: 0.8,
               delay: 1,
             }}
-            className="
+            className={`
               mx-auto
               grid
               w-full
               max-w-5xl
               grid-cols-4
               gap-0
-            "
+            `}
           >
 
             {statistics.map((stat, index) => (
@@ -572,7 +574,7 @@ export default function Herosection() {
                 whileHover={{
                   y: -5,
                 }}
-                className="
+                className={`
                   flex
                   min-w-0
                   flex-col
@@ -582,13 +584,13 @@ export default function Herosection() {
                   px-1
                   text-center
                   last:border-r-0
-                "
+                `}
               >
 
                 {/* NUMBER */}
 
                 <h2
-                  className="
+                  className={`
                     font-['Bebas_Neue']
                     text-xl
                     leading-none
@@ -600,7 +602,7 @@ export default function Herosection() {
                     md:text-4xl
 
                     lg:text-5xl
-                  "
+                  `}
                 >
                   {stat.number}
                 </h2>
@@ -608,7 +610,7 @@ export default function Herosection() {
                 {/* LABEL */}
 
                 <p
-                  className="
+                  className={`
                     mt-1
                     whitespace-nowrap
                     font-['Poppins']
@@ -623,7 +625,7 @@ export default function Herosection() {
 
                     md:text-[10px]
                     md:tracking-[2px]
-                  "
+                  `}
                 >
                   {stat.label}
                 </p>
@@ -640,7 +642,7 @@ export default function Herosection() {
       ====================================================== */}
 
       <div
-        className="
+        className={`
           absolute
           bottom-0
           left-0
@@ -650,7 +652,7 @@ export default function Herosection() {
           from-transparent
           via-amber-400
           to-transparent
-        "
+        `}
       />
     </section>
   );
